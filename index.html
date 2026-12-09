@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منيو محمصة قرمشة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Reem+Kufi:wght@700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0905;--bg2:#15110a;--ink:#f3e6c4;--muted:#b9a57a;
+  --g1:#7a5a18;--g2:#c9982e;--g3:#ffe9a8;--g4:#f6c94f;--g5:#a7781f;
+  --gold:linear-gradient(100deg,var(--g1) 0%,var(--g2) 18%,var(--g3) 32%,var(--g4) 45%,var(--g5) 60%,var(--g3) 75%,var(--g2) 88%,var(--g1) 100%);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:
+  radial-gradient(1200px 600px at 50% -200px,#3a2a0c 0%,transparent 70%),
+  radial-gradient(800px 500px at 100% 40%,#1f170a 0%,transparent 70%),
+  var(--bg);color:var(--ink);font:300 17px/1.6 "Tajawal",system-ui,sans-serif;overflow-x:clip}
+.gold-text{background:var(--gold);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== Hero ===== */
+.hero{position:relative;text-align:center;padding:clamp(40px,7vw,90px) 16px clamp(30px,5vw,60px);overflow:hidden}
+.frame{max-width:860px;margin:auto;padding:clamp(28px,5vw,56px) clamp(16px,4vw,40px);position:relative;
+  border:2px solid transparent;border-radius:28px;
+  background:linear-gradient(var(--bg2),var(--bg2)) padding-box,var(--gold) border-box;
+  box-shadow:0 0 0 6px #0b0905,0 0 0 7px #7a5a1866,0 30px 80px -20px #000,0 0 60px -10px #c9982e55}
+.crest{width:92px;height:92px;margin:0 auto 10px;display:block;filter:drop-shadow(0 4px 14px #f6c94f55)}
+.brand{font-family:"Lalezar","Reem Kufi",serif;font-weight:400;font-size:clamp(64px,15vw,150px);line-height:1;margin:0;letter-spacing:0;
+  filter:drop-shadow(0 3px 0 #3a2a0c) drop-shadow(0 10px 24px #f6c94f44)}
+.sub{font-family:"Reem Kufi",serif;font-weight:700;font-size:clamp(20px,4vw,30px);margin:8px 0 0}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;margin:18px auto 0;max-width:420px}
+.orn i{flex:1;height:2px;background:var(--gold)}
+.orn b{width:12px;height:12px;transform:rotate(45deg);background:var(--gold)}
+.tag{margin:16px 0 0;color:var(--muted);font-size:16px}
+.sparkle{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff3c8;box-shadow:0 0 12px 3px #f6c94f;animation:tw 3s ease-in-out infinite;opacity:.0}
+@keyframes tw{50%{opacity:1;transform:scale(1.4)}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="sparkle" style="top:14%;right:12%"></span>
+  <span class="sparkle" style="top:30%;left:9%;animation-delay:.8s"></span>
+  <span class="sparkle" style="bottom:18%;right:20%;animation-delay:1.6s"></span>
+  <span class="sparkle" style="bottom:28%;left:22%;animation-delay:2.2s"></span>
+  <div class="frame">
+    <svg class="crest" viewBox="0 0 100 100" aria-hidden="true">
+      <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffe9a8"/><stop offset=".45" stop-color="#f6c94f"/><stop offset=".7" stop-color="#a7781f"/><stop offset="1" stop-color="#ffe9a8"/></linearGradient></defs>
+      <circle cx="50" cy="50" r="46" fill="none" stroke="url(#gg)" stroke-width="3"/>
+      <circle cx="50" cy="50" r="39" fill="none" stroke="url(#gg)" stroke-width="1" stroke-dasharray="2 4"/>
+      <ellipse cx="50" cy="52" rx="16" ry="24" fill="url(#gg)" transform="rotate(-28 50 52)"/>
+      <path d="M44 32 C56 44 44 60 56 74" stroke="#2a1d07" stroke-width="3" fill="none" stroke-linecap="round" transform="rotate(-28 50 52)"/>
+    </svg>
+    <h1 class="brand gold-text">قرمشة</h1>
+    <p class="sub gold-text">محمصة · بن · مكسرات</p>
+    <div class="orn"><i></i><b></b><i></i></div>
+    <p class="tag">قائمة الأسعار — الأسعار بالجنيه المصري</p>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#0b0905e6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-block:1px solid #c9982e44}
+.nav-in{max-width:1180px;margin:auto;display:flex;gap:10px;padding:12px 16px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;color:var(--g3);font:700 15px "Tajawal",sans-serif;padding:10px 18px;border-radius:999px;min-height:44px;display:flex;align-items:center;
+  border:1px solid #c9982e66;background:linear-gradient(#1a140a,#0f0b06);transition:.25s}
+.nav a:hover,.nav a.on{background:var(--gold);background-size:200% 100%;color:#1b1204;border-color:transparent;box-shadow:0 0 18px #f6c94f55}
+.nav a:focus-visible,.search input:focus-visible{outline:2px solid var(--g3);outline-offset:2px}
+.search{max-width:1180px;margin:22px auto 0;padding:0 16px}
+.search input{width:100%;font:400 16px "Tajawal",sans-serif;color:var(--ink);padding:14px 20px;border-radius:16px;min-height:48px;
+  border:1px solid #c9982e66;background:#120e08}
+.search input::placeholder{color:#8f7c55}
+</style>
+<nav class="nav"><div class="nav-in" id="nav"></div></nav>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن صنف…" aria-label="ابحث عن صنف"></div>
+
+<style>
+main{max-width:1180px;margin:auto;padding:10px 16px 40px}
+.cat{padding-top:44px}
+.cat-h{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.cat-h h2{font-family:"Reem Kufi",serif;font-weight:700;font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0;white-space:nowrap;
+  filter:drop-shadow(0 2px 10px #f6c94f33)}
+.cat-h i{flex:1;height:2px;background:linear-gradient(270deg,var(--g4),transparent)}
+.cat-h span{color:var(--muted);font-size:14px;white-space:nowrap}
+.card{border-radius:22px;padding:8px clamp(14px,3vw,30px);
+  border:1px solid transparent;background:linear-gradient(160deg,#1a140b,#0f0c07) padding-box,linear-gradient(160deg,#f6c94f,#7a5a18 40%,#3a2a0c 60%,#c9982e) border-box;
+  box-shadow:0 20px 50px -25px #000,inset 0 1px 0 #ffe9a822;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.it{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid #c9982e1f}
+.it .n{font-weight:300;font-size:18px;color:var(--ink)}
+.it .d{flex:1;border-bottom:2px dotted #c9982e55;transform:translateY(-5px);min-width:16px}
+.it .p{font-family:"Reem Kufi",serif;font-weight:700;font-size:19px;white-space:nowrap;direction:rtl}
+.it .p small{font-family:"Tajawal";font-weight:400;font-size:13px;color:var(--muted);margin-inline-start:4px}
+.it.hot .n{font-weight:700;color:var(--g3)}
+.badge{font:700 11px "Tajawal";color:#1b1204;background:var(--gold);padding:2px 8px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
+.empty{text-align:center;color:var(--muted);padding:60px 0;display:none}
+@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}.it .n{font-size:17px}}
+</style>
+<main id="menu"></main>
+<p class="empty" id="empty">لا يوجد صنف بهذا الاسم</p>
+
+<style>
+footer{text-align:center;padding:40px 16px 60px;border-top:1px solid #c9982e33;margin-top:30px}
+footer .brand{font-size:56px}
+footer p{color:var(--muted);margin:6px 0 0;font-size:15px}
+</style>
+<footer>
+  <div class="brand gold-text">قرمشة</div>
+  <p>جودة التحميص… وطعم يدوم</p>
+  <p>الأسعار قابلة للتغيير — مستهلك ديسمبر</p>
+</footer>
+
+<script>
+{
+const DATA = [["محمصات", [["كاجو عادي", 1090], ["كاجو ني", 800], ["مشكل مكسرات ليمون", 1050], ["مشكل مكسرات مالح", 1050], ["فستق ايراني ليمون", 1250], ["فستق امريكي ليمون", 1350], ["فستق امريكي مالح", 1350], ["لوز ليمون", 880], ["لوز مدخن", 880], ["لوز مالح", 880], ["لوز ني", 800], ["لوز ني مقشر", 850], ["عين جمل", 750], ["بندق ابيض محمص", 1050], ["حمص شامي", 300], ["ذرة اسباني مالح", 210], ["ذرة اسباني جبنة", 210], ["سوداني اسواني", 245], ["سوداني مالح", 245], ["سوداني مدخن", 245], ["صيني مالح", 325], ["صيني ميكس", 300], ["كناكر باربكيو", 245], ["كناكر جبنة", 245], ["كناكر شطة", 245], ["كناكر كاتشب", 245], ["لب سوبر مالح", 300], ["لب سوري مالح", 190], ["لب سوري بلا ملح", 190], ["لب سوري جبنة", 200], ["لب سوري شطة", 200], ["لب سوري باربكيو", 200], ["لب سوري مقشر جبنة", 255], ["لب سوري مقشر خل", 255], ["لب كوسه", 370], ["لب ابيض قرع", 410], ["لب ابيض قرع بلا ملح", 420], ["لب بطيخ ايراني", 300], ["مقرمشات ميكس", 180], ["كونو سناكس نكهات", 150], ["روستيكا سناكس نكهات", 150], ["بيكان مقشر", 1600], ["مكاديميا بقشره", 1400], ["بيكان بقشرة", 1350], ["لوز برازيلي", 3500], ["بذور يقطين", 480], ["فستق حلبي", 1400], ["مشكل مكسرات اكسترا", 1300], ["مشكل مكسرات صحي", 850], ["سوداني فلسطيني", 275], ["عرض قرمشه", 300]]], ["بن", [["بن فاتح", 750], ["بن وسط", 800], ["بن سبريسو", 850], ["بن غامق", 800], ["قهوة بندق", 750], ["هيل محمص", 1800], ["نسكافيه جولد", 1600], ["نسكافيه كلاسك", 1250], ["هوت شوكليت", 400], ["بن محوج", 920]]], ["تمور و ياميش", [["زبيب بلدي احمر", 250], ["زبيب بلدي اسود", 250], ["زبيب بلدي اصفر", 290], ["رطب سكري", 235], ["مفتل سكري", 240], ["تمر مجدول مصري", 220], ["تمر مجدول اردني", 650], ["تمر مفروم 1 ك", 230], ["تمر المدينة", 520], ["تمر فاكيوم 900 جرام", 230]]], ["الامانة", [["زيت فروة الرأس", 175], ["زيت تغذية الشعر", 175], ["زيت نمو الشعر مكثف", 175], ["زيت نمو الشعر", 175], ["زيت الافندر", 175], ["زيت الروزماري", 175], ["زيت الوجه الليلي", 175], ["زيت الوجه النهاري", 175], ["زيت الحنه", 175], ["زيت الكافور", 175], ["زيت الجسم للترطيب", 175], ["زيت الاطفال", 175], ["زيت الجسم مضاد للسيلوليت", 175], ["زيت اللحيه", 175], ["زيت بذور الشيا", 195], ["زيت المفاصل", 175], ["زيت الجوجوبا", 175], ["زيت اللوز الحلو", 240], ["زيت الزنجبيل", 175], ["زيت الكركم", 175], ["زيت الحلبة", 175], ["زيت حبة البركة", 140], ["زيت السمسم", 140], ["زيت الجرجير", 140], ["زيت القسط الهندي", 195], ["زيت تخفيف السعال", 175], ["زيت السدر", 175], ["زيت بذور العنب", 195], ["زيت الروزماري مع السدر", 175], ["زيت الغار و الزيتون", 175], ["زيت جوز الهند سبراى", 140], ["زيت بذر المشمش", 175], ["زيت القرنفل", 175], ["زيت اسبيشيال", 175], ["زيت بذر يقطين", 175], ["زيت بذر الكتان", 150], ["زيت جوز الهند برطمان", 240], ["بن حموي احمر 180 جرام", 180], ["تمر خضري", 220]]], ["الحموي", [["بن حموي اسود 180 جرام", 220], ["بن حموي ازرق 180 جرام", 240], ["بن حموي اخضر 180 جرام", 220], ["بن حموي اصفر 180 جرام", 220], ["ستي كافي اورجينال", 45], ["ستي كافيه موكا", 45], ["ستي كافيه فانليا", 45], ["ستي كافيه بندق", 45], ["ستي كافيه كراميل", 45]]], ["ايس كريم", [["فستق اخضر ايطالي", 415], ["مستكة فستق اكسترا", 415], ["سنيكرز كاجو", 290], ["لوتس بلجيكي", 290], ["مانجا اكسترا", 290], ["فراوله اكسترا", 290], ["ليمون ايطالي", 290], ["لبان ايطالي", 290], ["زبادي توت", 290], ["فانليا سبيشيال", 290], ["فانليا اوريو اكسترا", 290], ["شوكولا نوتيلا", 290], ["بوظه عربي قشطة و فستق", 350], ["كونو بسكويت ايس كريم", 3], ["بولة فستق اخضر ايطالي", 35], ["بوله مستكة فستق اكسترا", 35], ["بوله سنيكر كاجو", 30], ["بوله لوتس بلجيكي", 30], ["بوله مانجا اكسترا", 30], ["بوله فراوله اكسترا", 30], ["بوله ليمون ايطالي", 30], ["بوله لبان ايطالي", 30], ["بوله زبادي توت", 30], ["بوله فانليا سبيشيال", 30], ["بوله فانليا اوريو اكسترا", 30], ["بوله شوكولا نوتيلا", 30], ["بوله ميكس", 40], ["ايس كريم ميكس وزن", 385]]], ["رفوف", [["ويفر برطان", 27], ["بطرمان مانجا قطع", 370], ["برنجلز ملح كبير", 155], ["برنجلز شطة حار كبير", 155], ["برنجلز كريمة بصل و ليمون كبير", 155], ["برنجلز كاتشب كبير", 155], ["برنجلز شطة و ليمون صغير", 55], ["برنجلز باربكيو صغير", 55], ["برنجلز كريمة بصل و ليمون صغير", 55], ["برنجلز جبنة صغير", 55], ["ميجا شيبس كريمة بصل و بطاطس", 45], ["ميجا شيبس كباب", 45], ["ميجا شيبس فراخ", 45], ["ميجا شيب استاكوذا", 45], ["ميجا شيبس شطة و ليمون", 45], ["كريسبي شوكولا", 25], ["كريسبي فراوله", 25], ["ويفر روس بندق", 50], ["ويفر روس اسبريسو", 50], ["ويفر روس شوكولا و كريمة", 50], ["ويفر روس كاكاو", 50], ["بسكويت قهوة", 30], ["زبدة فول سوداني 300 جرام", 110], ["مته الخارطه", 140], ["متة بيبوري", 140], ["مختوم فلسطيني 1 ك", 700], ["عسل مكسرات 600 جرام", 450], ["اكسيد القوه 350 جرام", 550], ["عسل برسيم 500 جرام", 250], ["عسل برسيم 1 كيلو", 390], ["دبس تمر 350 جرام", 190], ["شاي كرك", 110], ["مصاصه", 10], ["ظرف شاي كرك", 15], ["كيس ديربي صغير", 10], ["كيس ديربي كبير", 120], ["ويفر روس بندق صغير", 25], ["ويفر روس كاكاو صغير", 25], ["ويفر روس شوكولا صغير", 25], ["برطمان غزل البنات", 15], ["بسكويت هانكو شوكولاته", 10]]], ["ضيافات", [["توفي", 160], ["جيلي", 300], ["جيلي ديلوس", 400], ["جيلي بينز", 300], ["كاندي كولا", 300], ["بسكويت كونو", 300], ["شيكو رول", 250], ["توفي الشمج", 460], ["كاندي شرايط", 250], ["بريتزل", 145], ["شكوبون", 150], ["فواكه مجففه مكس بتبريد", 2200], ["خضار مجفف", 2200], ["سوداني سمسم", 180], ["مارشميلو اسباني", 260], ["من وسلوى فستق", 700], ["نوجا فول وسط", 190], ["سمسمية", 230], ["نوجا فستق وسط", 700], ["بنبون قهوة", 225], ["بسكويت", 290], ["كاندي مانجا", 300], ["ايفانتي حجر", 250]]], ["مشروبات ايس", [["ايس كابتشينو", 70], ["ايس لاتيه", 65], ["ايس اسبنش لاتيه", 85], ["ايس امريكانو", 50], ["ايس موكا", 85]]], ["مشروبات ساخنه", [["كوب قهوة سنجل", 20], ["كوب قهوة دبل", 25], ["كوباية قهوة فرنساوي", 35], ["كوب نسكافيه", 35], ["كوب كابتشينو", 45], ["كوب موكا", 55], ["كوباية هوت شوكليت", 40], ["كوباية اسبريسو سنجل", 25], ["كوباية اسبريسو دبل", 30], ["كوباية لاتيه", 40], ["كوب شاي", 10], ["شاي بلبن", 30], ["كوب شاي كرك", 30], ["كورتادو", 35], ["ميكاتو", 40], ["فلات وايت", 50], ["اسبنش لاتيه", 55], ["امريكانو", 35], ["سحلب", 40], ["سحلب مكسرات", 50], ["كوب قهوة بسكوت", 50], ["كوب اعشاب طبيعيه", 20]]]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('ar-EG',{useGrouping:false});
+const nav=document.getElementById('nav'),menu=document.getElementById('menu'),q=document.getElementById('q'),empty=document.getElementById('empty');
+nav.innerHTML=DATA.map((c,i)=>`<a href="#c${i}">${esc(c[0])}</a>`).join('');
+menu.innerHTML=DATA.map((c,i)=>`
+<section class="cat" id="c${i}">
+  <div class="cat-h"><h2 class="gold-text">${esc(c[0])}</h2><i></i><span>${fmt(c[1].length)} صنف</span></div>
+  <div class="card">${c[1].map(([n,p])=>{const hot=/عرض/.test(n);return `<div class="it${hot?' hot':''}" data-n="${esc(n)}"><span class="n">${esc(n)}${hot?'<span class="badge">عرض</span>':''}</span><span class="d"></span><span class="p gold-text">${fmt(p)}<small>ج.م</small></span></div>`}).join('')}</div>
+</section>`).join('');
+
+const norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').trim();
+q.addEventListener('input',()=>{
+  const v=norm(q.value);let any=0;
+  document.querySelectorAll('.cat').forEach(sec=>{
+    let k=0;sec.querySelectorAll('.it').forEach(it=>{const ok=!v||norm(it.dataset.n).includes(v);it.style.display=ok?'':'none';if(ok)k++});
+    sec.style.display=k?'':'none';any+=k;
+  });
+  empty.style.display=any?'none':'block';
+});
+
+const links=[...nav.querySelectorAll('a')];
+const bar=document.querySelector('.nav');
+let lock=0;
+const centerChip=a=>{const r=a.getBoundingClientRect(),nr=nav.getBoundingClientRect();nav.scrollLeft+=(r.left+r.width/2)-(nr.left+nr.width/2);};
+const setOn=id=>{links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));const a=nav.querySelector('a.on');if(a)centerChip(a);};
+links.forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  const sec=document.querySelector(a.getAttribute('href'));if(!sec||sec.style.display==='none')return;
+  const h=sec.querySelector('.cat-h');
+  const y=h.getBoundingClientRect().top+window.scrollY-bar.offsetHeight-14;
+  setOn(sec.id);lock=Date.now();
+  window.scrollTo({top:y,behavior:'smooth'});
+}));
+const io=new IntersectionObserver(es=>{if(Date.now()-lock<1200)return;es.forEach(e=>{if(e.isIntersecting)setOn(e.target.id)})},{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('.cat').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
